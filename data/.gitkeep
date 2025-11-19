@@ -1,0 +1,3 @@
+# This file ensures the data directory is tracked by git
+# Add your sanitation_data.csv file here (or use .gitignore to exclude it)
+
